@@ -11,3 +11,14 @@ __pycache__/
 *.tmp
 results.json
 dist/
+
+# Build output (setuptools, pybuild, debhelper)
+build/
+dist/
+.pybuild/
+debian/.debhelper/
+debian/otsec/
+debian/files
+debian/*.substvars
+debian/*.debhelper
+debian/debhelper-build-stamp

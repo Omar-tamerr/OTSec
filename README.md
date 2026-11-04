@@ -2,7 +2,7 @@
 
 [![PyPI Version](https://img.shields.io/pypi/v/otsec)](https://pypi.org/project/otsec/)
 [![Python Version](https://img.shields.io/pypi/pyversions/otsec)](https://pypi.org/project/otsec/)
-[![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![YouTube](https://img.shields.io/badge/YouTube-OTSec-blue)](https://www.youtube.com/@OTSec)
 
 
@@ -148,8 +148,14 @@ requirements.txt          # Runtime dependencies
 
 ## 📄 License
 
-All rights reserved © Omar Tamer  
-This software is provided for educational, ethical, and authorized testing only.
+MIT © 2025 Omar Tamer — see [LICENSE](LICENSE).
+
+## ⚖️ Authorized Use Only
+
+OTSec talks to industrial and IoT devices, and some commands **write** to them (`inject`).
+Use it only on systems you own or have written permission to test, and run write
+operations in a lab or simulator, never on live production equipment. The author accepts
+no liability for misuse.
 
 ---
 
